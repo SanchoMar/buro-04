@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-concrete: #EAE7E1;
+    --bg-concrete-dark: #DFDBD2;
+    --ink-primary: #111110;
+    --ink-muted: #5C5A55;
+    --line-grid: rgba(17, 17, 16, 0.14);
+    --accent-signal: #C83E2B;
+  }
+
+  html {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-concrete);
+    color: var(--ink-primary);
+    scroll-behavior: auto; /* Управляется через Lenis */
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Тонкая тактильная текстура архитектурной бумаги */
+.paper-grain {
+  background-image: radial-gradient(rgba(17, 17, 16, 0.055) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Скрытие стандартного скроллбара для чистоты чертежа */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #EAE7E1;
+}
+::-webkit-scrollbar-thumb {
+  background: #111110;
+}
